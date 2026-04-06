@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BarberPro - Site modelo profissional para barbearia com foco em agendamentos e vendas." />
+  <meta name="keywords" content="barbearia, corte masculino, barba, site para barbearia" />
+  <meta name="author" content="BarberPro" />
+  <title>BarberPro | Barbearia Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="topo">
+    <div class="container nav-wrap">
+      <a href="#topo" class="logo">Barber<span>Pro</span></a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu">
+        <a href="index.html">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#agendamento" class="btn btn-sm">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="kicker">Barbearia Premium</p>
+        <h1>Estilo, precisão e presença em cada corte.</h1>
+        <p>
+          Transforme seu visual com atendimento personalizado, ambiente sofisticado
+          e profissionais especializados em cabelo e barba.
+        </p>
+        <div class="hero-actions">
+          <a href="#agendamento" class="btn">Agendar Horário</a>
+          <a href="#servicos" class="btn btn-outline">Ver Serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <h2>Serviços & Preços</h2>
+        <p class="section-sub">Pacotes pensados para elevar sua autoestima.</p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Corte Tradicional</h3>
+            <p>Corte personalizado com acabamento profissional.</p>
+            <strong>R$ 45,00</strong>
+          </article>
+          <article class="card">
+            <h3>Barba Modelada</h3>
+            <p>Desenho de barba com toalha quente e finalização.</p>
+            <strong>R$ 35,00</strong>
+          </article>
+          <article class="card">
+            <h3>Combo Premium</h3>
+            <p>Corte + barba + hidratação com produto premium.</p>
+            <strong>R$ 75,00</strong>
+          </article>
+          <article class="card">
+            <h3>Camuflagem de Fios Brancos</h3>
+            <p>Correção natural para cabelo ou barba.</p>
+            <strong>R$ 50,00</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="sobre">
+      <div class="container split">
+        <div>
+          <h2>Sobre a BarberPro</h2>
+          <p>
+            Somos uma barbearia focada em experiência, qualidade e resultado.
+            Nosso time une tradição e tendências modernas para valorizar o estilo
+            de cada cliente.
+          </p>
+          <ul class="check-list">
+            <li>Atendimento com horário marcado</li>
+            <li>Produtos profissionais</li>
+            <li>Ambiente confortável e climatizado</li>
+            <li>Equipe experiente e atualizada</li>
+          </ul>
+        </div>
+        <div class="stats-grid">
+          <div class="stat"><span>+5.000</span><small>Clientes atendidos</small></div>
+          <div class="stat"><span>4.9/5</span><small>Avaliação média</small></div>
+          <div class="stat"><span>8 anos</span><small>de mercado</small></div>
+          <div class="stat"><span>+20</span><small>estilos dominados</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="container">
+        <h2>Galeria</h2>
+        <p class="section-sub">Alguns resultados recentes de clientes.</p>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80" alt="Corte masculino degradê" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=800&q=80" alt="Barbeiro finalizando barba" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" alt="Cliente após corte moderno" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Detalhe de acabamento em cabelo" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="depoimentos">
+      <div class="container">
+        <h2>Depoimentos</h2>
+        <div class="testimonials-grid">
+          <blockquote>
+            “Ambiente top e barbeiros muito profissionais. Melhor corte que já fiz.”
+            <cite>— Lucas M.</cite>
+          </blockquote>
+          <blockquote>
+            “Pontualidade, qualidade e ótimo atendimento. Recomendo demais.”
+            <cite>— Rafael S.</cite>
+          </blockquote>
+          <blockquote>
+            “Fecho mensalmente o combo premium. Excelente custo-benefício.”
+            <cite>— André C.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipe">
+      <div class="container">
+        <h2>Equipe</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <h3>Diego Rocha</h3>
+            <p>Especialista em fade e cortes modernos.</p>
+          </article>
+          <article class="team-card">
+            <h3>Bruno Alves</h3>
+            <p>Foco em barba clássica e acabamento premium.</p>
+          </article>
+          <article class="team-card">
+            <h3>Caio Martins</h3>
+            <p>Especialista em visagismo masculino.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="faq">
+      <div class="container">
+        <h2>Perguntas Frequentes</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Precisa agendar com antecedência?</summary>
+            <p>Recomendamos pelo menos 1 dia de antecedência para garantir seu horário ideal.</p>
+          </details>
+          <details>
+            <summary>Quais formas de pagamento vocês aceitam?</summary>
+            <p>Aceitamos PIX, cartão de débito, crédito e dinheiro.</p>
+          </details>
+          <details>
+            <summary>Vocês atendem sem horário marcado?</summary>
+            <p>Sim, conforme disponibilidade do dia. Prioridade para clientes agendados.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agendamento">
+      <div class="container split form-wrap">
+        <div>
+          <h2>Agende seu horário</h2>
+          <p>Preencha o formulário e receba confirmação no WhatsApp.</p>
+          <p><strong>Endereço:</strong> Rua Exemplo, 123 - Centro</p>
+          <p><strong>Horário:</strong> Seg a Sáb, 09h às 20h</p>
+          <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        </div>
+
+        <form id="booking-form" novalidate>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required />
+
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" required />
+
+          <label for="servico">Serviço</label>
+          <select id="servico" name="servico" required>
+            <option value="">Selecione</option>
+            <option>Corte Tradicional</option>
+            <option>Barba Modelada</option>
+            <option>Combo Premium</option>
+            <option>Camuflagem</option>
+          </select>
+
+          <label for="data">Data</label>
+          <input type="date" id="data" name="data" required />
+
+          <button type="submit" class="btn">Confirmar Agendamento</button>
+          <p id="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© 2026 BarberPro. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contato.html">Contato</a>
+        <a href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
